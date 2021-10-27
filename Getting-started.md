@@ -27,3 +27,6 @@ JSON.saveS("./text.json", [{test: "Hello world"}]);
 // Load JSON from file
 const loadedJSON = JSON.loadS("./text.json");
 ```
+
+# Features
+Explore all features in [exports](exports)
