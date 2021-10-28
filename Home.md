@@ -7,10 +7,14 @@ Mylas is a npm package that makes the loading and storing of data from fs easy a
 <img src="https://raw.githubusercontent.com/raouldeheer/Mylas/HEAD/.github/logo.png" width="600"> 
 
 
-## Installation
+# Installation
 Install Mylas from NPM
 ```ts
 npm i mylas
 // Or
 yarn add mylas
 ```
+
+# History
+* (28-10-2021) Over 100k npm downloads
+
