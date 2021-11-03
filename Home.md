@@ -17,4 +17,5 @@ yarn add mylas
 
 # History
 * (28-10-2021) Over 100k npm downloads
+* (3-11-2021) Over 100k Weekly downloads
 
