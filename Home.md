@@ -19,4 +19,5 @@ yarn add mylas
 * (28-10-2021) Over 100k npm downloads
 * (3-11-2021) Over 100k Weekly downloads
 * (4-11-2021) Over 200k npm downloads
+* (11-11-2021) Over 300k npm downloads
 
