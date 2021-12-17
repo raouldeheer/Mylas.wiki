@@ -11,7 +11,7 @@ And all the functions inside of [file](File).
 json exports the [json](Json) object
 
 # file
-fileexports the [file](File) object
+file exports the [file](File) object
 
 # dir
 dir exports the [dir](Dir) object
