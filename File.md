@@ -90,7 +90,7 @@ Using Await.
 ```ts
 import { File } from "mylas";
 
-const loadedText = await File.load("./file.txt", undefined);
+const loadedText = await File.load("./file.txt");
 
 console.log(loadedText);
 ```
