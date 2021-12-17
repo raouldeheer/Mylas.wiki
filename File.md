@@ -85,7 +85,6 @@ load: (path: string, callback?: stringCallback | undefined) => Promise<string>;
 
 ### Examples:
 Using imported File object.   
-Without callback.  
 Using Await.  
 ```ts
 import { File } from "mylas";
