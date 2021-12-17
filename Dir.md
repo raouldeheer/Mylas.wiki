@@ -39,7 +39,7 @@ rmS: (path: string) => void;
 ```
 
 ### Examples:
-Using imported Fir object.  
+Using imported Dir object.  
 ```ts
 import { Dir } from "mylas";
 
