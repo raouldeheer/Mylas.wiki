@@ -3,10 +3,10 @@ The file object consists of:
 ## loadS
 
 Loads string data from file synchronous. 
-Parameters:
+### Parameters:
  - *path* {string} path to load from. 
 
-Call signature:
+### Call signature:
 ```ts
 loadS: (path: string) => string;
 ```
@@ -35,11 +35,11 @@ console.log(loadedText);
 ## saveS
 
 Saves string data to file synchronous. 
-Parameters:
+### Parameters:
  - *path* {string} path to save to. 
  - *data* {string} data to save. 
 
-Call signature:
+### Call signature:
 ```ts
 saveS: (path: string, data: string) => void;
 ```
@@ -74,11 +74,11 @@ String.saveS("./file.txt", data);
 ## load
 
 Loads string data from file asynchronous. 
-Parameters:
+### Parameters:
  - *path* {string} path to load from. 
  - *callback* {stringCallback} callback to call.
 
-Call signature:
+### Call signature:
 ```ts
 load: (path: string, callback?: stringCallback | undefined) => Promise<string>;
 ```
@@ -109,12 +109,12 @@ mylas.file.load("./file.txt", data => {
 ## save
 
 Saves string data to file asynchronous. 
-Parameters:
+### Parameters:
  - *path* {string} path to save to. 
  - *data* {string} data to save.
  - *callback* {voidCallback} callback to call.
 
-Call signature:
+### Call signature:
 ```ts
 save: (path: string, data: string, callback?: voidCallback | undefined) => Promise<void>;
 ```
@@ -151,11 +151,11 @@ await String.save("./file.txt", data);
 ## loadW
 
 Loads string data from file multithreaded. 
-Parameters:
+### Parameters:
  - *path* {string} path to load from. 
  - *callback* {stringCallback} callback to call.
 
-Call signature:
+### Call signature:
 ```ts
 loadW: (path: string, callback?: stringCallback | undefined) => Promise<string>;
 ```
@@ -186,12 +186,12 @@ mylas.file.loadW("./file.txt", data => {
 ## saveW
 
 Saves string data to file multithreaded. 
-Parameters:
+### Parameters:
  - *path* {string} path to save to. 
  - *data* {string} data to save.
  - *callback* {voidCallback} callback to call.
 
-Call signature:
+### Call signature:
 ```ts
 saveW: (path: string, data: string, callback?: voidCallback | undefined) => Promise<void>;
 ```
