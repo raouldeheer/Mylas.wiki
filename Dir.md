@@ -180,3 +180,32 @@ mylas.dir.check("./exampleDir/", result => {
     console.log(result);
 });
 ```
+
+# nodeModules
+
+finds where the node_modules directories are.
+### Parameters:
+ - *input* optional {{ cwd?: string; relative?: boolean; } | string} input optional cwd input.
+
+### Call signature:
+```ts
+nodeModules: (input?: { cwd?: string; relative?: boolean; } | string) => string[];
+```
+
+### Examples:
+Using imported Dir object.  
+```ts
+import { Dir } from "mylas";
+
+const result = Dir.nodeModules();
+
+console.log(result); // => ["../node_modules", "node_modules"]
+```
+Using imported default mylas object.  
+```ts
+import mylas from "mylas";
+
+const result = mylas.dir.nodeModules();
+
+console.log(result); // => ["../node_modules", "node_modules"]
+```
