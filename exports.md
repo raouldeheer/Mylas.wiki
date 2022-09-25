@@ -18,3 +18,6 @@ dir exports the [dir](Dir) object
 
 # buf
 buf exports the [buf](Buf) object
+
+# mylas/register
+mylas/register does not export anything but it registers the prototypes for JSON and String.
