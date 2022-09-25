@@ -22,6 +22,15 @@ Mylas.saveS("./text.txt", "Hello world!");
 const loadedData = Mylas.loadS("./text.txt");
 
 // Save JSON to file
+Mylas.Json.saveS("./text.json", [{test: "Hello world"}]);
+
+// Load JSON from file
+const loadedJSON = Mylas.Json.loadS("./text.json");
+
+/// OR
+import "mylas/register";
+
+// Save JSON to file
 JSON.saveS("./text.json", [{test: "Hello world"}]);
 
 // Load JSON from file
