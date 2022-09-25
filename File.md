@@ -61,7 +61,7 @@ mylas.file.saveS("./file.txt", data);
 ```
 Using String object.  
 ```ts
-import "mylas";
+import "mylas/register";;
 
 const data = "hello: world";
 data.saveS("./file.txt");
@@ -139,7 +139,7 @@ await mylas.file.save("./file.txt", data);
 ```
 Using String object.  
 ```ts
-import "mylas";
+import "mylas/register";;
 
 const data = "hello: world";
 await data.save("./file.txt");
@@ -216,7 +216,7 @@ await mylas.file.saveW("./file.txt", data);
 ```
 Using String object.  
 ```ts
-import "mylas";
+import "mylas/register";;
 
 const data = "hello: world";
 await data.saveW("./file.txt");

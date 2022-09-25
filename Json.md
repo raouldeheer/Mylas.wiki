@@ -33,7 +33,7 @@ console.log(loadedObject);
 ```
 Using JSON object.  
 ```ts
-import "mylas";
+import "mylas/register";
 
 const loadedObject = JSON.loadS("./file.json");
 
@@ -72,7 +72,7 @@ mylas.json.saveS<TypeOfData>("./file.json", data);
 ```
 Using JSON object.  
 ```ts
-import "mylas";
+import "mylas/register";;
 
 const data = { hello: "world" };
 JSON.saveS("./file.json", data);
@@ -118,7 +118,7 @@ mylas.json.load<TypeOfData>("./file.json", data => {
 Using JSON object.  
 Using Await.  
 ```ts
-import "mylas";
+import "mylas/register";;
 
 const loadedObject = await JSON.load("./file.json");
 
@@ -162,7 +162,7 @@ await mylas.json.save<TypeOfData>("./file.json", data);
 ```
 Using JSON object.  
 ```ts
-import "mylas";
+import "mylas/register";;
 
 const data = { hello: "world" };
 JSON.save("./file.json", data);
@@ -208,7 +208,7 @@ mylas.json.loadW<TypeOfData>("./file.json", data => {
 Using JSON object.  
 Using Await.  
 ```ts
-import "mylas";
+import "mylas/register";
 
 const loadedObject = await JSON.loadW("./file.json");
 
@@ -252,7 +252,7 @@ await mylas.json.saveW<TypeOfData>("./file.json", data);
 ```
 Using JSON object.  
 ```ts
-import "mylas";
+import "mylas/register";;
 
 const data = { hello: "world" };
 JSON.saveW("./file.json", data);
